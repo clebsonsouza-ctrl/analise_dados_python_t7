@@ -17,5 +17,5 @@ PROJETO
 
 7º - criar e executar (respondendo as perguntas de negócio, com gráficos, tabelas e view) o arquivo 3_analise.ipynb (camada gold (ouro))
 
-8. Subir para o github com commits e branchs
+8º -  Subir para o github com commits e branchs
 
