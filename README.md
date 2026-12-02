@@ -7,15 +7,16 @@ PROJETO
 
 2º - no arquivo .env.example (alterar nome para .env) colocar a sua senha  e o banco (transparencia) do postgresql
 
-3º - Criar um banco no postgresql transparência
+3º - alterar no config.py o DRIVE_FILE_ID = "1mJAs3_cKk_HBXIUfHCIj_f42YyIspet1" 
 
-4º - criar e executar o arquivo 0_criar_banco.sql
+4º - Criar um banco no postgresql transparência
 
-5º - criar e executar o arquivo 1_extrair.py (camada Raw (bronze))
+5º - criar e executar o arquivo 0_criar_banco.sql
 
-6º - criar e executar o arquivo 2_transformar.py (camada silver (prata))
+6º - criar e executar o arquivo 1_extrair.py (camada Raw (bronze))
 
-7º - criar e executar (respondendo as perguntas de negócio, com gráficos, tabelas e view) o arquivo 3_analise.ipynb (camada gold (ouro))
+7º - criar e executar o arquivo 2_transformar.py (camada silver (prata))
 
-8º -  Subir para o github com commits e branchs
+8º - criar e executar (respondendo as perguntas de negócio, com gráficos, tabelas e view) o arquivo 3_analise.ipynb (camada gold (ouro))
 
+9º - Subir para o github com commits e branchs
